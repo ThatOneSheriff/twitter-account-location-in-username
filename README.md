@@ -1,5 +1,32 @@
 # X/Twitter Location Flag & Blocker
 
+> **Unofficial fork** of [incconutwo/twitter-account-location-in-username](https://github.com/incconutwo/twitter-account-location-in-username), which was itself forked from [RhysSullivan's original](https://github.com/RhysSullivan/twitter-account-location-in-username). All credit for the extension goes to them. The store links below install the original, not this fork.
+
+## Changes in this fork
+
+Based on the 1.2.3 Chrome Web Store release. Only `chrome/` is patched; `firefox/` is unchanged upstream 1.2.2.
+
+**Fixes**
+- One flag per post instead of two, and the @handle no longer shifts
+- Blocking a country no longer hides others whose names contain it (Oman/Romania, Niger/Nigeria)
+- A failed post, like or follow request is no longer sent a second time
+- Changing filters on X's settings page no longer throws an error
+- Turning the extension on, or off and on again, works without a page reload
+- Posts seen while rate limited get their flag later instead of staying blank
+- Dashboard counts each post once, and blocked countries match across the popup, dashboard and settings page
+
+**Speed**
+- Cached users show a flag almost immediately
+- Shorter waits for new users
+- X lookups go to posts on screen first and skip ones already scrolled past
+- Far fewer layout checks while scrolling
+
+**Privacy:** like the original, this fork sends usernames from your feed and basic usage events to the original developer's server. See [PRIVACY.md](PRIVACY.md).
+
+**Install:** follow [Manual Installation](#%EF%B8%8F-manual-installation-developer-build) and turn off the original extension first, or you will see two flags.
+
+---
+
 A browser extension that displays the country flag of X.com (Twitter) users next to their usernames and allows you to automatically hide posts based on specific countries.
 
 > **Enjoying the extension?** Please consider dropping a **Star ⭐** on this repository to show your support! It helps visibility a ton.
